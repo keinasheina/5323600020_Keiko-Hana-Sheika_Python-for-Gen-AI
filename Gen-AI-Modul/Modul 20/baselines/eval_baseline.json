@@ -1,0 +1,28 @@
+{
+  "summary": {
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 1.0,
+    "n": 3
+  },
+  "results": [
+    {
+      "question": "What is the default k in Reciprocal Rank Fusion?",
+      "faithfulness": 1.0,
+      "answer_relevance": 1.0,
+      "hallucination": 1.0
+    },
+    {
+      "question": "How much chunk overlap is recommended?",
+      "faithfulness": 1.0,
+      "answer_relevance": 1.0,
+      "hallucination": 1.0
+    },
+    {
+      "question": "What does HyDE embed instead of the query?",
+      "faithfulness": 1.0,
+      "answer_relevance": 1.0,
+      "hallucination": 1.0
+    }
+  ]
+}
